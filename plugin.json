@@ -1,0 +1,39 @@
+{
+  "name": "siyuan-native-workspace",
+  "author": "jiangeeeeee",
+  "url": "https://github.com/jiangeeeeee/siyuan-native-workspace",
+  "version": "0.6.1",
+  "minAppVersion": "3.8.12",
+  "backends": [
+    "darwin",
+    "windows",
+    "linux",
+    "docker"
+  ],
+  "frontends": [
+    "desktop",
+    "browser-desktop"
+  ],
+  "displayName": {
+    "default": "源生工作台",
+    "zh-CN": "源生工作台"
+  },
+  "description": {
+    "default": "Keep tasks, a calendar, SiYuan notes and local folders together by project. Add tasks from the macOS menu bar.",
+    "zh-CN": "按项目整理待办、日历、思源笔记和本机文件夹。Mac 菜单栏也能记待办、翻笔记、打开资料目录。"
+  },
+  "readme": {
+    "default": "README.md"
+  },
+  "keywords": [
+    "思源工作台",
+    "项目",
+    "待办",
+    "日历",
+    "文件夹",
+    "workspace"
+  ],
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "disabledInPublish": true
+}
