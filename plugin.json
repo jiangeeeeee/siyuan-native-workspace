@@ -2,7 +2,7 @@
   "name": "siyuan-native-workspace",
   "author": "jiangeeeeee",
   "url": "https://github.com/jiangeeeeee/siyuan-native-workspace",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "minAppVersion": "3.8.12",
   "backends": [
     "darwin",
@@ -16,11 +16,13 @@
   ],
   "displayName": {
     "default": "源生工作台",
-    "zh-CN": "源生工作台"
+    "zh-CN": "源生工作台",
+    "zh_CN": "源生工作台"
   },
   "description": {
-    "default": "Organize tasks, notes and folders by project. Fixes slow scrolling and typing in long notes when Native Handwriting is active.",
-    "zh-CN": "按项目整理待办、思源笔记和电脑文件夹。修复与源生笔迹同时使用时长文档滚动、输入卡顿的问题。"
+    "default": "Organize tasks, notes and folders by project. Save task filters, reconnect missing items and pick up where you left off in a note, recording or PDF.",
+    "zh-CN": "按项目整理待办、思源笔记和电脑文件夹。常用的筛选可以存下来。下次打开项目，还能接着读上回的讲义或听那段录音。",
+    "zh_CN": "按项目整理待办、思源笔记和电脑文件夹。常用的筛选可以存下来。下次打开项目，还能接着读上回的讲义或听那段录音。"
   },
   "readme": {
     "default": "README.md"
